@@ -1,5 +1,5 @@
 ## Kurulum ve Güvenlik
-*  [Elasticsearch Kurulum](Elasticsearch/Elasticsearch Kurulum)
+*  [Elasticsearch Kurulum](Elasticsearch/Elasticsearch_Kurulum)
 *  [Kibana Kurulum](Elasticsearch/Kibana Kurulum)
 *  [Logstash ve Filebeat Kurulum](Elasticsearch/Logstash ve Filebeat Kurulum)
 *  [Security Ayarları](Elasticsearch/Security Ayarları) 
