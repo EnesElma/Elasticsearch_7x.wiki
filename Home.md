@@ -1,17 +1,17 @@
 ## Kurulum ve Güvenlik
 *  [Elasticsearch Kurulum](https://github.com/EnesElma/Elasticsearch_7x/wiki/Elasticsearch-Kurulum)
-*  [Kibana Kurulum](Elasticsearch/Kibana Kurulum)
+*  [Kibana Kurulum](Elasticsearch/KibanaKurulum)
 *  [Logstash ve Filebeat Kurulum](Elasticsearch/Logstash ve Filebeat Kurulum)
-*  [Security Ayarları](Elasticsearch/Security Ayarları) 
+*  [Security Ayarları](Elasticsearch/SecurityAyarları) 
 <br>
 
 ## Döküman Yönetimi
- *  [Index Oluşturma ve Silme](Elasticsearch/Index Oluşturma ve Silme)
- *  [Document Indexleme](Elasticsearch/Document Indexleme)
- *  [Document Güncelleme](Elasticsearch/Document Güncelleme)
- *  [Upsert (Update or Insert)](http://gitlab.merpazar.com.tr/merpa/c2c_emusiad/wikis/Elasticsearch/Upsert-(Update-or-Insert))
- *  [Reindex Tablo Aktarma](Elasticsearch/Reindex Tablo Aktarma)
- *  [Alias Takma Ad Kullanımı](Elasticsearch/Alias Takma Ad Kullanımı)
+ *  [Index Oluşturma ve Silme](Elasticsearch/Index)
+ *  [Document Indexleme](Elasticsearch/Document)
+ *  [Document Güncelleme](Elasticsearch/Document)
+ *  [Upsert (Update or Insert)](Update-or-Insert)
+ *  [Reindex Tablo Aktarma](Elasticsearch/Reindex)
+ *  [Alias Takma Ad Kullanımı](Elasticsearch/Alias)
 <br>
 
 ## Mapping ve Analyzer
