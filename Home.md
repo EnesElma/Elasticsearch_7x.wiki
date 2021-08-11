@@ -10,8 +10,8 @@
  *  [Document Indexleme](https://github.com/EnesElma/Elasticsearch_7x/wiki/Document-Indexleme)
  *  [Document Güncelleme](https://github.com/EnesElma/Elasticsearch_7x/wiki/Document-G%C3%BCncelleme)
  *  [Upsert (Update or Insert)](https://github.com/EnesElma/Elasticsearch_7x/wiki/Upsert-(Update-or-Insert))
- *  [(Reindex Tablo Aktarma)](Elasticsearch/Reindex)
- *  [(Alias Takma Ad Kullanımı)](Elasticsearch/Alias)
+ *  ["Reindex Tablo Aktarma"](Elasticsearch/Reindex)
+ *  ["Alias Takma Ad Kullanımı"](Elasticsearch/Alias)
 <br>
 
 ## Mapping ve Analyzer
