@@ -3,6 +3,7 @@ Elasticsearch logları **/var/log/elasticsearch** altına kaydedilir. Bu loglar 
 Örneğin elastic'te yapılan arama sorgularının loglarını filebeat ve logstash kullanarak elastic'e kaydettiğimizi düşünelim. Bu sorgular **/var/log/elasticsearch/elasticsearch_index_search_slowlog.log** dosyasına kaydedilir(**search sorgularının nasıl kaydedildiğini incelemek için [tıklayınız.](https://stackoverflow.com/a/45726884))**. Öncelikle **filebeat.yml** dosyasında istenen log dosyasının konumu aşağıdaki gibi kaydedilmelidir:
  ![Screenshot_2 (1)](https://user-images.githubusercontent.com/45045243/129000972-cb83ad6c-23b1-4c49-b5ca-d02d65d6f269.png)
 
+
 Ardından **/etc/logstash/conf.d/** klasörü altında aşağıdaki içerikle **filebeat.conf** isimli config dosyası oluşturulur:
 
 ````ruby
