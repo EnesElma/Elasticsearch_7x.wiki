@@ -1,5 +1,5 @@
 ## Kurulum ve Güvenlik
-*  [Elasticsearch Kurulum](https://github.com/EnesElma/Elasticsearch_7x/wiki/Elasticsearch-Kurulum)
+*  [Elasticsearch Kurulum](Elasticsearch-Kurulum)
 *  [Kibana Kurulum](https://github.com/EnesElma/Elasticsearch_7x/wiki/Kibana-Kurulum)
 *  [Logstash ve Filebeat Kurulum](https://github.com/EnesElma/Elasticsearch_7x/wiki/Logstash-ve-Filebeat-Kurulum)
 *  [Security Ayarları](https://github.com/EnesElma/Elasticsearch_7x/wiki/Security-Ayarlar%C4%B1) 
