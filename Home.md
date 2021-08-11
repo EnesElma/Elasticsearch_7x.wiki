@@ -15,17 +15,17 @@
 <br>
 
 ## Mapping ve Analyzer
- *  [Mapping](Elasticsearch/Mapping)
- *  [Tokenizer ve Analyzer](Elasticsearch/Tokenizer ve Analyzer) 
- *  [Türkçe Karakter Tokenizer](Elasticsearch/Türkçe Karakter Tokenizer)
+ *  [Mapping](Mapping)
+ *  [Tokenizer ve Analyzer](Elasticsearch/Tokenizer) 
+ *  [Türkçe Karakter Tokenizer](Elasticsearch/Türkçe)
 <br>
 
 ## Search İşlemleri
- *  [Sorgu Türleri](Elasticsearch/Sorgu Türleri)
+ *  [Sorgu Türleri](Elasticsearch/Sorgu)
 
 ### Leaf Query
 ###### Term Level Arama
- *  [URL ile Arama](Elasticsearch/URL ile Arama)
+ *  [URL ile Arama](Elasticsearch/URL)
  *  [Term ve Terms Arama](Elasticsearch/Term ve Terms Arama)
  *  [Wildcard Arama](Elasticsearch/Wildcard Arama)
  *  [Range Arama](Elasticsearch/Range Arama)
