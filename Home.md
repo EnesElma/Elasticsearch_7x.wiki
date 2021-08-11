@@ -1,12 +1,12 @@
 ## Kurulum ve Güvenlik
 *  [Elasticsearch Kurulum](Elasticsearch-Kurulum)
-*  [Kibana Kurulum](https://github.com/EnesElma/Elasticsearch_7x/wiki/Kibana-Kurulum)
-*  [Logstash ve Filebeat Kurulum](https://github.com/EnesElma/Elasticsearch_7x/wiki/Logstash-ve-Filebeat-Kurulum)
+*  [Kibana Kurulum](Kibana-Kurulum)
+*  [Logstash ve Filebeat Kurulum](Logstash-ve-Filebeat-Kurulum)
 *  [Security Ayarları](Security-Ayarları) 
 <br>
 
 ## Döküman Yönetimi
- *  [Index Oluşturma ve Silme](https://github.com/EnesElma/Elasticsearch_7x/wiki/Index-Olu%C5%9Fturma-ve-Silme)
+ *  [Index Oluşturma ve Silme](Index-Oluşturma-ve-Silme)
  *  [Document Indexleme](https://github.com/EnesElma/Elasticsearch_7x/wiki/Document-Indexleme)
  *  [Document Güncelleme](https://github.com/EnesElma/Elasticsearch_7x/wiki/Document-G%C3%BCncelleme)
  *  [Upsert (Update or Insert)](https://github.com/EnesElma/Elasticsearch_7x/wiki/Upsert-(Update-or-Insert))
