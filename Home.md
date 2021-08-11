@@ -16,8 +16,8 @@
 
 ## Mapping ve Analyzer
  *  [Mapping](Mapping)
- *  [Tokenizer ve Analyzer](Elasticsearch/Tokenizer) 
- *  [Türkçe Karakter Tokenizer](Elasticsearch/Türkçe)
+ *  [Tokenizer ve Analyzer](Tokenizer ve Analyzer) 
+ *  [Türkçe Karakter Tokenizer](Türkçe Karakter Tokenizer)
 <br>
 
 ## Search İşlemleri
