@@ -16,7 +16,7 @@
 
 ## Mapping ve Analyzer
  *  [Mapping](Mapping)
- *  [Tokenizer ve Analyzer]((Tokenizer ve Analyzer)) 
+ *  [Tokenizer ve Analyzer](Tokenizer-ve-Analyzer) 
  *  [Türkçe Karakter Tokenizer](Türkçe Karakter Tokenizer)
 <br>
 
